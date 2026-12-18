@@ -1,0 +1,20 @@
+# Python önbellek ve derlenmiş dosyalar
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Sanal ortamlar
+.venv/
+venv/
+env/
+
+# PyInstaller build çıktıları
+build/
+dist/
+*.spec
+
+# İşletim sistemi ve editör dosyaları
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
